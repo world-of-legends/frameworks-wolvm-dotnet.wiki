@@ -10,5 +10,7 @@
 4. **ConsoleBgExpression** - `consolebg` - Set or get background of console - `consolebg : <12:int>;`
 5. **ConsoleTitleExpression** - `consoletitle` - Set or get title of console - `consoletitle : <My First Program on WoL VM:string>;`
 6. **ConsoleClearExpression** - `clear` - Clear console - `clear;`
+7. **ReadKeyExpression** - `readkey` - Read key and if argument is true - return char of inputed key, if argument is false - return code of inputed key. If this expression haven`t arguments - return null - `print : <Inputed key :string>, (readkey : true);`
+8. **ExitExpression** - `exit` - Exit from the program with ... value - `exit : <0:int>;`
 
 While so!
