@@ -1,4 +1,4 @@
-# Thread Framework v 1.0.0
+# Thread Framework v 0.7.0
 **Thread** - is framework where:
 * _Add expressions for create, edit, stop and just work with threads_
 * _Add classes for work with threads_
