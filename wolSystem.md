@@ -1,5 +1,5 @@
-# System Framework v0.7.0
-**System** - is framework where:
+# wolSystem Framework v0.7.0
+**wolSystem** - is framework where:
 * _Add expressions for work with console_
 * _Add base expressions (for example 'sleep')_
 ## Classes
