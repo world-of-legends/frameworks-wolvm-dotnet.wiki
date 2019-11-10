@@ -12,5 +12,6 @@
 6. **ConsoleClearExpression** - `clear` - Clear console - `clear;`
 7. **ReadKeyExpression** - `readkey` - Read key and if argument is true - return char of inputed key, if argument is false - return code of inputed key. If this expression haven't arguments - return null - `print : <Inputed key :string>, (readkey : true);`
 8. **ExitExpression** - `exit` - Exit from the program with ... value - `exit : <0:int>;`
+9. **RandomExpression** - `random` - Generate pseudorandom numbers. If expression havent arguments - generate double from 0.0 until 1.0. If expression have one argument - generate integer from 0 until ... - `random : <100:int>;`
 
 While so!
