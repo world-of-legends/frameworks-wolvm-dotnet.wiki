@@ -1,7 +1,8 @@
-# wolSystem Framework v0.7.0
+# wolSystem Framework v0.8.0
 **wolSystem** - is framework where:
 * _Add expressions for work with console_
 * _Add base expressions (for example 'sleep')_
+* _Add expressions for work with files - from 0.8.0 framework version_
 ## Classes
 ## Expressions
 1. **PrintExpression** - `print` - Print value to console - `print : <Hello World:string>;`
